@@ -1,0 +1,127 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="UTF-8">
+<title>Conoces A Tu Artista - Cuestionario Milo J</title>
+<style>
+body {
+  background-color: #F5E6D3;
+  color: #3B2412;
+  font-family: Arial, sans-serif;
+}
+h1, h2, h3 {
+  color: #7B4B24;
+}
+a {
+  color: #4A90B8;
+}
+input, select, textarea {
+  border: 1px solid #7B4B24;
+}
+input[type="submit"] {
+  background-color: #4A90B8;
+  color: #FFFFFF;
+}
+</style>
+</head>
+<body>
+
+<h1>Conoces A Tu Artista</h1>
+
+<ul>
+  <li><a href="cuestionario.html">Cuestionario</a></li>
+  <li><a href="contactanos.html">Contáctanos</a></li>
+  <li><a href="quienes-somos.html">Quiénes Somos</a></li>
+</ul>
+
+<hr>
+
+<h1>Milo J</h1>
+
+<img src="https://es.wikipedia.org/wiki/Special:FilePath/Milo_J_(cropped).jpg" alt="Foto de Milo J" width="300">
+
+<p>
+Camilo Joaquín Villarruel, conocido como Milo J, es un cantante, rapero y folclorista argentino nacido el 25 de octubre de 2006 en Morón, Buenos Aires.
+</p>
+
+<h2>Secciones del formulario</h2>
+<ul>
+  <li><a href="#nombre">Nombre completo</a></li>
+  <li><a href="#correo">Correo electrónico</a></li>
+  <li><a href="#numero">Número de teléfono</a></li>
+  <li><a href="#favorita">Canción favorita de Milo J</a></li>
+  <li><a href="#primera">Primera canción que escuchaste</a></li>
+  <li><a href="#otros">Otros cantantes que te gustan</a></li>
+  <li><a href="#desde-cuando">Desde cuándo escuchas a Milo J</a></li>
+  <li><a href="#fan">¿Te consideras fan?</a></li>
+  <li><a href="#genero">Género favorito</a></li>
+  <li><a href="#album">Álbum favorito</a></li>
+  <li><a href="#comentarios">Comentarios</a></li>
+</ul>
+
+<hr>
+
+<form>
+
+  <h3 id="nombre">Nombre completo</h3>
+  <label for="nombre-input">¿Cuál es tu nombre completo?</label><br>
+  <input type="text" id="nombre-input" name="nombre_completo"><br><br>
+
+  <h3 id="correo">Correo electrónico</h3>
+  <label for="correo-input">¿Cuál es tu correo?</label><br>
+  <input type="email" id="correo-input" name="correo"><br><br>
+
+  <h3 id="numero">Número de teléfono</h3>
+  <label for="numero-input">¿Cuál es tu número?</label><br>
+  <input type="tel" id="numero-input" name="numero"><br><br>
+
+  <h3 id="favorita">Canción favorita sobre Milo J</h3>
+  <label for="favorita-input">¿Cuál es tu canción favorita de él?</label><br>
+  <input type="text" id="favorita-input" name="cancion_favorita"><br><br>
+
+  <h3 id="primera">Primera canción que escuchaste</h3>
+  <label for="primera-input">¿Cuál fue la primera canción de Milo J que escuchaste?</label><br>
+  <input type="text" id="primera-input" name="primera_cancion"><br><br>
+
+  <h3 id="otros">Otros cantantes que te gustan</h3>
+  <label for="otros-input">¿Qué otros cantantes te gustan?</label><br>
+  <input type="text" id="otros-input" name="otros_cantantes"><br><br>
+
+  <h3 id="desde-cuando">Desde cuándo escuchas a Milo J</h3>
+  <label for="desde-cuando-input">¿Desde cuándo escuchas a Milo J?</label><br>
+  <input type="date" id="desde-cuando-input" name="desde_cuando"><br><br>
+
+  <h3 id="fan">¿Te consideras fan?</h3>
+  <input type="checkbox" id="fan-si" name="es_fan" value="si">
+  <label for="fan-si">Sí, me considero fan de Milo J</label><br>
+  <input type="checkbox" id="fan-no" name="no_es_fan" value="no">
+  <label for="fan-no">No me considero fan</label><br><br>
+
+  <h3 id="genero">Género favorito</h3>
+  <p>¿Cuál de estos estilos de Milo J te gusta más?</p>
+  <input type="radio" id="genero-urbano" name="genero_favorito" value="urbano">
+  <label for="genero-urbano">Urbano</label><br>
+  <input type="radio" id="genero-rap" name="genero_favorito" value="rap">
+  <label for="genero-rap">Rap</label><br>
+  <input type="radio" id="genero-folclore" name="genero_favorito" value="folclore">
+  <label for="genero-folclore">Folclore</label><br><br>
+
+  <h3 id="album">Álbum favorito</h3>
+  <label for="album-input">Elige tu álbum favorito:</label><br>
+  <select id="album-input" name="album_favorito">
+    <option value="111">111</option>
+    <option value="La Vida Era Mas Corta">La Vida Era Mas Corta</option>
+    <option value="166">166</option>
+    <option value="otro">Otro</option>
+  </select><br><br>
+
+  <h3 id="comentarios">Comentarios</h3>
+  <label for="comentarios-input">Déjanos un comentario:</label><br>
+  <textarea id="comentarios-input" name="comentarios" rows="4" cols="40" maxlength="100"></textarea><br><br>
+
+  <input type="submit" value="Enviar">
+
+</form>
+
+</body>
+</html>
